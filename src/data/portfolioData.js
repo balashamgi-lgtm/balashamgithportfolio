@@ -12,6 +12,27 @@ export const PROFILE = {
     "I'm Bala Shamgith, a Frontend Developer passionate about building modern, responsive, and visually engaging web experiences with React.js, Next.js, TypeScript, and JavaScript.",
   email: "balashamgi@gmail.com",
   github: "https://github.com/balashamgi-lgtm",
+  linkedin: "https://www.linkedin.com/in/bala-shamgith-480b0b232/",
+  x: "https://x.com/balashamgi",
+  instagram: "https://www.instagram.com/shamgith_?hvrq=MTRwemw4Mzcwd2w2dQ%3D%3D",
+  socials: [
+    {
+      label: "GitHub",
+      href: "https://github.com/balashamgi-lgtm",
+    },
+    {
+      label: "LinkedIn",
+      href: "https://www.linkedin.com/in/bala-shamgith-480b0b232/",
+    },
+    {
+      label: "X",
+      href: "https://x.com/balashamgi",
+    },
+    {
+      label: "Instagram",
+      href: "https://www.instagram.com/shamgith_?hvrq=MTRwemw4Mzcwd2w2dQ%3D%3D",
+    },
+  ],
   resumeUrl: "/files/resume.pdf",
   heroImage: "/images/about1.png",
   contactImage: "/images/about4.png",

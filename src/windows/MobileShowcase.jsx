@@ -276,15 +276,15 @@ const ContactScreen = () => (
 
       <div className="grid grid-cols-2 gap-3 pt-2">
         <a
-          href="https://github.com/MrBala Shamgith"
+          href="https://github.com/balashamgi-lgtm"
           target="_blank"
           className="flex flex-col items-center justify-center py-4 bg-gray-50 hover:bg-gray-100 rounded-2xl active:scale-95 transition-all cursor-pointer"
         >
           <img src="/icons/github.svg" className="w-6 h-6 mb-1" alt="github" />
           <span className="text-xs font-medium">GitHub</span>
         </a>
-        {/* <a
-          href="https://www.linkedin.com/in/MrBala Shamgith/"
+        <a
+          href="https://www.linkedin.com/in/bala-shamgith-480b0b232/"
           target="_blank"
           className="flex flex-col items-center justify-center py-4 bg-blue-50 hover:bg-blue-100 rounded-2xl active:scale-95 transition-all cursor-pointer"
         >
@@ -294,7 +294,7 @@ const ContactScreen = () => (
             alt="linkedin"
           />
           <span className="text-xs font-medium text-blue-700">LinkedIn</span>
-        </a> */}
+        </a>
       </div>
     </div>
   </div>

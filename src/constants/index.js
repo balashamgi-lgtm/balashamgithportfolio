@@ -192,28 +192,27 @@ const socials = [
     bg: "#f4656b",
     link: "https://github.com/balashamgi-lgtm",
   },
-  // {
-  //   id: 2,
-  //   text: "Platform",
-  //   icon: "/icons/atom.svg",
-  //   bg: "#4bcb63",
-  //   link: "https://mrBala Shamgith.web.app/",
-  // },
-  // {
-  //   id: 3,
-  //   text: "LinkedIn",
-  //   icon: "/icons/linkedin.svg",
-  //   bg: "#05b6f6",
-  //   link: "https://www.linkedin.com/in/MrBala Shamgith/",
-  // },
-  // {
-  //   id: 4,
-  //   text: "Twitter/X",
-  //   icon: "/icons/twitter.svg",
-  //   bg: "#ff866b",
-  //   link: "https://x.com/Bala Shamgith_dev",
-  // },
-
+  {
+    id: 2,
+    text: "LinkedIn",
+    icon: "/icons/linkedin.svg",
+    bg: "#05b6f6",
+    link: "https://www.linkedin.com/in/bala-shamgith-480b0b232/",
+  },
+  {
+    id: 3,
+    text: "Twitter/X",
+    icon: "/icons/twitter.svg",
+    bg: "#ff866b",
+    link: "https://x.com/balashamgi",
+  },
+  {
+    id: 4,
+    text: "Instagram",
+    icon: "/icons/share.svg",
+    bg: "#4bcb63",
+    link: "https://www.instagram.com/shamgith_?hvrq=MTRwemw4Mzcwd2w2dQ%3D%3D",
+  },
 ];
 
 const photosLinks = [
