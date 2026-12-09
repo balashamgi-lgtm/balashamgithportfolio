@@ -108,7 +108,7 @@ const ContactSection = () => {
                       {PROFILE.name}
                     </h3>
                     <p className="text-xs text-cyan-300 font-mono">
-                      Full Stack Web Developer
+                      Frontend Developer
                     </p>
                   </div>
                 </div>

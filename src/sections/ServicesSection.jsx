@@ -2,7 +2,7 @@ import {
   Globe,
   Layers,
   Layout,
-  Server,
+  Sparkles,
   Smartphone,
   Wrench,
 } from "lucide-react";
@@ -18,7 +18,7 @@ import {
 const SERVICE_ICONS = {
   Globe,
   Layout,
-  Server,
+  Sparkles,
   Layers,
   Smartphone,
   Wrench,
@@ -42,8 +42,8 @@ const ServicesSection = () => {
             className="font-display text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl"
           />
           <p className="max-w-2xl text-base text-slate-400">
-            From responsive frontends to full-stack web applications and ongoing
-            maintenance.
+            From responsive user interfaces to interactive React.js & Next.js
+            applications and ongoing frontend care.
           </p>
         </div>
 

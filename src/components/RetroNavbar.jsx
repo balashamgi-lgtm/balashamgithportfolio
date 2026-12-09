@@ -49,13 +49,10 @@ const RetroNavbar = ({ onOpenResume }) => {
         {/* Brand / System Masthead */}
         <a
           href="#hero"
-          className="flex items-center gap-2.5 group focus:outline-none"
+          className="flex items-center group focus:outline-none"
         >
-          <span className="size-8 bg-[#242424] text-[#F3EBDD] flex items-center justify-center font-pixel text-xs border-2 border-[#242424] group-hover:bg-[#D96C36] transition-colors">
-            LW
-          </span>
           <div className="leading-none">
-            <span className="font-classic text-xl sm:text-2xl tracking-tight text-[#242424] block">
+            <span className="font-classic text-xl sm:text-2xl tracking-tight text-[#242424] block group-hover:text-[#D96C36] transition-colors">
               {OWNER.name}
             </span>
             <span className="font-roboto text-[10px] uppercase tracking-widest text-[#68734B] hidden sm:block">
@@ -66,25 +63,18 @@ const RetroNavbar = ({ onOpenResume }) => {
 
         {/* Desktop Links */}
         <ul className="hidden lg:flex items-center gap-1">
-          {NAV_ITEMS.map(({ id, num, label }) => {
+          {NAV_ITEMS.map(({ id, label }) => {
             const isActive = activeId === id;
             return (
               <li key={id}>
                 <a
                   href={`#${id}`}
-                  className={`px-3 py-1.5 font-roboto text-xs uppercase tracking-wider border-2 transition-all flex items-center gap-1.5 ${
+                  className={`px-3 py-1.5 font-roboto text-xs uppercase tracking-wider border-2 transition-all flex items-center ${
                     isActive
                       ? "bg-[#242424] text-[#F3EBDD] border-[#242424] shadow-[2px_2px_0_#D96C36]"
                       : "border-transparent text-[#242424] hover:border-[#242424] hover:bg-[#E8DDC8]"
                   }`}
                 >
-                  <span
-                    className={
-                      isActive ? "text-[#D6AA45]" : "text-[#D96C36]"
-                    }
-                  >
-                    {num}
-                  </span>
                   <span>{label}</span>
                 </a>
               </li>
@@ -120,20 +110,19 @@ const RetroNavbar = ({ onOpenResume }) => {
       {mobileOpen && (
         <div className="lg:hidden border-t-2 border-[#242424] bg-[#E8DDC8] px-4 py-4">
           <ul className="grid grid-cols-2 sm:grid-cols-3 gap-2">
-            {NAV_ITEMS.map(({ id, num, label }) => {
+            {NAV_ITEMS.map(({ id, label }) => {
               const isActive = activeId === id;
               return (
                 <li key={id}>
                   <a
                     href={`#${id}`}
                     onClick={handleNavClick}
-                    className={`flex items-center gap-2 px-3 py-2.5 border-2 border-[#242424] font-roboto text-xs uppercase tracking-wider ${
+                    className={`flex items-center px-3 py-2.5 border-2 border-[#242424] font-roboto text-xs uppercase tracking-wider ${
                       isActive
                         ? "bg-[#242424] text-[#F3EBDD]"
                         : "bg-[#F3EBDD] text-[#242424] hover:bg-[#D6AA45]"
                     }`}
                   >
-                    <span className="text-[#D96C36] font-bold">{num}</span>
                     <span>{label}</span>
                   </a>
                 </li>

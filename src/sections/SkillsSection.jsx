@@ -1,9 +1,8 @@
 import {
   Code,
-  Database,
   Layers,
   Palette,
-  Server,
+  Sparkles,
   Wrench,
 } from "lucide-react";
 import { SKILL_CATEGORIES } from "../data/portfolioData";
@@ -18,11 +17,9 @@ import {
 
 const CATEGORY_ICONS = {
   "Frontend Development": Code,
-  "Backend Development": Server,
-  Database: Database,
-  "Frameworks & Libraries": Layers,
+  "Styling & UI": Palette,
+  "Frontend Libraries & State": Layers,
   "Tools & Platforms": Wrench,
-  "UI/UX & Design": Palette,
 };
 
 const SkillsSection = () => {
@@ -46,7 +43,7 @@ const SkillsSection = () => {
           />
           <p className="max-w-2xl text-base text-slate-400">
             Focused on modern JavaScript, React ecosystems, responsive styling,
-            and full-stack fundamentals.
+            and interactive frontend development.
           </p>
         </div>
 

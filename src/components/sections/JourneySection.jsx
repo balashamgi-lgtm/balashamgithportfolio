@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { JOURNEY_MILESTONES } from "#constants/portfolioData";
 import ScrollReveal from "#components/reactbits/ScrollReveal";
 import DecryptedText from "#components/reactbits/DecryptedText";
@@ -30,17 +30,23 @@ const JourneySection = () => {
           {JOURNEY_MILESTONES.map((item, idx) => (
             <ScrollReveal key={item.index} delay={idx * 0.08}>
               <div className="relative md:pl-16">
-                {/* Timeline Index Marker */}
-                <div className="hidden md:flex absolute left-0 top-5 size-14 bg-[#E8DDC8] border-2 border-[#242424] shadow-[3px_3px_0_#242424] items-center justify-center font-pixel text-xs text-[#242424]">
-                  {item.index}
+                {/* Timeline Arrow Marker */}
+                <div
+                  aria-hidden="true"
+                  className="hidden md:flex absolute left-[11px] top-6 items-center"
+                >
+                  <span className="size-8 bg-[#E8DDC8] border-2 border-[#242424] shadow-[2px_2px_0_#242424] flex items-center justify-center text-[#D96C36]">
+                    <ArrowRight className="size-4 stroke-[2.5]" />
+                  </span>
+                  <span className="w-5 h-0.5 bg-[#242424]" />
                 </div>
 
                 <div className="retro-box bg-[#F3EBDD] p-5 sm:p-6">
                   <div className="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b-2 border-dashed border-[#242424]/25">
                     <div className="flex items-center gap-2.5">
-                      <span className="md:hidden font-pixel text-[10px] bg-[#242424] text-[#F3EBDD] px-2 py-0.5">
+                      {/* <span className="md:hidden font-pixel text-[10px] bg-[#242424] text-[#F3EBDD] px-2 py-0.5">
                         #{item.index}
-                      </span>
+                      </span> */}
                       <span className="font-pixel text-[10px] bg-[#68734B] text-[#F3EBDD] px-2 py-0.5 border border-[#242424]">
                         {item.type}
                       </span>
@@ -63,7 +69,7 @@ const JourneySection = () => {
                       </p>
                     </div>
 
-                    {item.link && (
+                    {/* {item.link && (
                       <a
                         href={item.link}
                         target="_blank"
@@ -73,7 +79,7 @@ const JourneySection = () => {
                         <span>{item.linkLabel}</span>
                         <ArrowUpRight className="size-3.5" />
                       </a>
-                    )}
+                    )} */}
                   </div>
                 </div>
               </div>

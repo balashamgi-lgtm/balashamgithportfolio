@@ -2,14 +2,14 @@ export const PROFILE = {
   name: "Bala Shamgith",
   firstName: "Bala",
   roles: [
-    "Full Stack Developer",
-    "Frontend Web Engineer",
-    "React.js Specialist",
-    "UI/UX-Focused Builder",
+    "Frontend Developer",
+    "React.js Developer",
+    "Next.js Developer",
+    "UI-Focused Frontend Developer",
   ],
-  headline: "Crafting fast, interactive & scalable web experiences.",
+  headline: "Building Digital Experiences Through Creative Frontend Development.",
   shortIntro:
-    "Web & Software Developer with strong fundamentals in Data Structures & Algorithms and hands-on experience building responsive, high-performance applications with React.js, Next.js, TypeScript, and Node.js.",
+    "I'm Bala Shamgith, a Frontend Developer passionate about building modern, responsive, and visually engaging web experiences with React.js, Next.js, TypeScript, and JavaScript.",
   email: "balashamgi@gmail.com",
   github: "https://github.com/balashamgi-lgtm",
   resumeUrl: "/files/resume.pdf",
@@ -24,11 +24,11 @@ export const PROFILE = {
 };
 
 export const ABOUT_CONTENT = {
-  subtitle: "Meet the Developer Behind the Code",
+  subtitle: "Meet the Frontend Developer Behind the Code",
   paragraphs: [
-    "I’m Bala Shamgith, a Web & Software Developer with strong fundamentals in Data Structures and Algorithms and hands-on experience building scalable, user-friendly web applications.",
-    "I specialize in JavaScript, React.js, HTML5, CSS3, and modern UI frameworks like Tailwind CSS, with a sharp focus on clean code, runtime performance, and responsive design across every screen size.",
-    "Currently, I’m actively applying DSA problem-solving patterns alongside full-stack React.js and Express.js development to build impactful, production-ready software.",
+    "I’m Bala Shamgith, a Frontend Developer with strong fundamentals in Data Structures and Algorithms and hands-on experience building responsive, user-friendly web applications.",
+    "I specialize in JavaScript, React.js, Next.js, TypeScript, HTML5, CSS3, and modern UI frameworks like Tailwind CSS, with a sharp focus on clean code, frontend performance, and responsive design across every screen size.",
+    "Currently, I’m actively applying DSA problem-solving patterns alongside React.js and Next.js frontend development to build impactful, interactive web experiences.",
   ],
   highlights: [
     {
@@ -38,13 +38,13 @@ export const ABOUT_CONTENT = {
     },
     {
       label: "Core Stack",
-      value: "React & Node",
-      detail: "Component architecture, REST APIs & modern state management",
+      value: "React & Next",
+      detail: "Component architecture, client API integration & state management",
     },
     {
-      label: "Engineering Focus",
+      label: "Frontend Focus",
       value: "Clean & Fast",
-      detail: "Responsive layouts, smooth animations & maintainable code",
+      detail: "Responsive layouts, smooth animations & maintainable UI code",
     },
   ],
 };
@@ -53,32 +53,22 @@ export const SKILL_CATEGORIES = [
   {
     category: "Frontend Development",
     accent: "from-indigo-500/20 to-cyan-500/20",
-    items: ["HTML5", "CSS3", "JavaScript (ES6+)", "TypeScript"],
+    items: ["HTML5", "CSS3", "JavaScript (ES6+)", "TypeScript", "React.js", "Next.js"],
   },
   {
-    category: "Backend Development",
-    accent: "from-emerald-500/20 to-teal-500/20",
-    items: ["Node.js", "Express.js", "REST APIs", "Zoho Catalyst"],
+    category: "Styling & UI",
+    accent: "from-pink-500/20 to-rose-500/20",
+    items: ["Tailwind CSS", "Responsive Design", "CSS Animations", "GSAP"],
   },
   {
-    category: "Database",
-    accent: "from-amber-500/20 to-orange-500/20",
-    items: ["SQL", "Data Storage", "API Data Modeling"],
-  },
-  {
-    category: "Frameworks & Libraries",
+    category: "Frontend Libraries & State",
     accent: "from-violet-500/20 to-purple-500/20",
-    items: ["React.js", "Next.js", "Tailwind CSS", "GSAP"],
+    items: ["React Bits", "Component Systems", "Client Routing", "REST API Integration"],
   },
   {
     category: "Tools & Platforms",
     accent: "from-sky-500/20 to-blue-500/20",
-    items: ["Git", "GitHub", "Vite", "Firebase Hosting"],
-  },
-  {
-    category: "UI/UX & Design",
-    accent: "from-pink-500/20 to-rose-500/20",
-    items: ["Responsive Design", "Interactive Animations", "Component Systems"],
+    items: ["Git", "GitHub", "Vite", "Firebase Hosting", "VS Code"],
   },
 ];
 
@@ -118,12 +108,12 @@ export const FEATURED_PROJECTS = [
   },
   {
     id: 4,
-    name: "Zoho Catalyst Serverless Web App",
-    tag: "Full Stack & Serverless",
+    name: "Gemini Clone — Interactive Web App",
+    tag: "Frontend & API Integration",
     thumbnail: "/images/blog5.jpg",
     description:
-      "A serverless web application hosted on Zoho Catalyst featuring persistent data storage capabilities and external API integration for dynamic client-server workflows.",
-    technologies: ["JavaScript", "REST APIs", "Zoho Catalyst", "Data Storage"],
+      "A responsive web application hosted on Zoho Catalyst, featuring an interactive chat UI and client-side REST API integration.",
+    technologies: ["JavaScript", "HTML5", "CSS3", "REST APIs"],
     liveUrl:
       "https://logesh-gemini-clone-60028867691.development.catalystserverless.in/app/index.html",
     sourceUrl: "https://github.com/balashamgi-lgtm",
@@ -134,24 +124,24 @@ export const EXPERIENCE_TIMELINE = [
   {
     id: 1,
     period: "Mar 2025 – Sep 2025",
-    title: "Full Stack Development Certification",
+    title: "Frontend & Web Development Certification",
     organization: "Udemy",
     description:
-      "Completed comprehensive Full Stack Development training covering React.js, JavaScript, Express.js, REST APIs, Databases, and Tailwind CSS.",
+      "Completed comprehensive web development training covering React.js, JavaScript, client-side API integration, and Tailwind CSS.",
     link: "https://www.udemy.com/certificate/UC-3fa55b7d-8840-4886-9611-7c50df3dbd24/",
     linkLabel: "View Certificate",
-    highlights: ["React.js", "Express.js", "Databases", "Tailwind CSS"],
+    highlights: ["React.js", "JavaScript", "REST APIs", "Tailwind CSS"],
   },
   {
     id: 2,
     period: "Aug 2025",
-    title: "Serverless Web Application Deployment",
+    title: "Interactive Web Application Deployment",
     organization: "Zoho Catalyst",
     description:
-      "Designed, built, and deployed a serverless web application on Zoho Catalyst with integrated data storage and API connectivity.",
+      "Built and deployed the responsive frontend interface for a web application hosted on Zoho Catalyst with client-side API connectivity.",
     link: "https://logesh-gemini-clone-60028867691.development.catalystserverless.in/app/index.html",
     linkLabel: "View Live App",
-    highlights: ["Serverless", "API Integration", "Data Storage"],
+    highlights: ["Responsive UI", "API Integration", "JavaScript"],
   },
   {
     id: 3,
@@ -165,10 +155,10 @@ export const EXPERIENCE_TIMELINE = [
   {
     id: 4,
     period: "Present",
-    title: "Frontend & Full-Stack Engineering",
+    title: "Frontend Engineering & Interactive UI",
     organization: "Independent Projects",
     description:
-      "Building interactive, responsive web applications with React.js, Next.js, TypeScript, Tailwind CSS, and GSAP—focused on clean architecture and user experience.",
+      "Building interactive, responsive web applications with React.js, Next.js, TypeScript, Tailwind CSS, and GSAP—focused on clean component architecture and user experience.",
     highlights: ["React.js", "Next.js", "TypeScript", "GSAP"],
   },
 ];
@@ -176,31 +166,31 @@ export const EXPERIENCE_TIMELINE = [
 export const SERVICES = [
   {
     id: 1,
-    title: "Website Development",
+    title: "Frontend Web Development",
     description:
-      "End-to-end creation of fast, accessible, SEO-ready websites tailored to your brand identity and user goals.",
+      "Creation of fast, accessible, SEO-ready websites tailored to your brand identity and user goals.",
     iconName: "Globe",
   },
   {
     id: 2,
-    title: "Frontend Development",
+    title: "React.js & Next.js Development",
     description:
       "Interactive, component-driven user interfaces built with React.js, Next.js, TypeScript, Tailwind CSS, and GSAP.",
     iconName: "Layout",
   },
   {
     id: 3,
-    title: "Backend Development",
+    title: "Website UI Implementation",
     description:
-      "Reliable server-side logic, RESTful APIs, and database integration using Node.js, Express.js, and SQL.",
-    iconName: "Server",
+      "Clean, pixel-accurate translation of designs into reusable frontend components and responsive layouts.",
+    iconName: "Layers",
   },
   {
     id: 4,
-    title: "Full Stack Development",
+    title: "UI Animation & Interactions",
     description:
-      "Seamless integration from database schema and API endpoints to polished, responsive frontend experiences.",
-    iconName: "Layers",
+      "Smooth, engaging motion and interactive web experiences crafted with GSAP, Tailwind CSS, and modern CSS.",
+    iconName: "Sparkles",
   },
   {
     id: 5,
@@ -211,7 +201,7 @@ export const SERVICES = [
   },
   {
     id: 6,
-    title: "Website Maintenance",
+    title: "Frontend Performance & Maintenance",
     description:
       "Ongoing performance optimization, bug squashing, dependency updates, and UI refinements to keep sites running smoothly.",
     iconName: "Wrench",
@@ -225,10 +215,8 @@ export const MARQUEE_ITEMS = [
   "JavaScript (ES6+)",
   "Tailwind CSS",
   "GSAP Animations",
-  "Node.js",
-  "Express.js",
-  "SQL",
-  "REST APIs",
+  "HTML5 & CSS3",
+  "REST API Integration",
   "Responsive Design",
   "Data Structures & Algorithms",
 ];

@@ -35,7 +35,7 @@ const HeroSection = () => {
           <div className="lg:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-2 rounded-full border border-indigo-500/25 bg-indigo-500/10 px-3.5 py-1.5 text-xs text-indigo-300 backdrop-blur-md">
               <Sparkles className="h-3.5 w-3.5 text-cyan-400" />
-              <DecryptedText text="WEB DEVELOPER & FULL STACK ENGINEER" />
+              <DecryptedText text="FRONTEND DEVELOPER" />
             </div>
 
             <div className="space-y-3">
@@ -50,12 +50,12 @@ const HeroSection = () => {
               </p>
 
               <h1 className="font-display text-4xl font-bold leading-[1.08] tracking-tight text-white sm:text-5xl lg:text-6xl xl:text-[4rem]">
-                <SplitText text="Crafting fast," as="span" stagger={0.025} />{" "}
+                <SplitText text="Building Digital" as="span" stagger={0.025} />{" "}
                 <GradientText className="inline-block">
-                  interactive
+                  Experiences
                 </GradientText>{" "}
                 <SplitText
-                  text="& scalable web experiences."
+                  text="Through Creative Frontend Development."
                   as="span"
                   delay={0.2}
                   stagger={0.02}
@@ -141,7 +141,7 @@ const HeroSection = () => {
                 <div className="relative overflow-hidden rounded-2xl aspect-[4/4.6]">
                   <img
                     src={PROFILE.heroImage}
-                    alt={`${PROFILE.name} — Web Developer`}
+                    alt={`${PROFILE.name} — Frontend Developer`}
                     className="h-full w-full object-cover object-top"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#06060a] via-transparent to-transparent" />
@@ -153,7 +153,7 @@ const HeroSection = () => {
                           {PROFILE.name}
                         </p>
                         <p className="font-mono text-xs text-cyan-300">
-                          React.js · Next.js · Node.js
+                          React.js · Next.js · TypeScript
                         </p>
                       </div>
                       <span className="flex items-center gap-1.5 rounded-full bg-emerald-500/15 px-2.5 py-1 text-[11px] font-medium text-emerald-300 border border-emerald-500/25">

@@ -482,10 +482,10 @@ const ABOUT_LOCATION = {
       kind: "file",
       fileType: "txt",
       position: "top-60 left-5",
-      subtitle: "Meet the Developer Behind the Code",
+      subtitle: "Meet the Frontend Developer Behind the Code",
       image: "/images/about5.png",
       description: [
-        "Hey! I’m Bala Shamgith 👋, Web & Software Developer with strong fundamentals in Data Structures and Algorithms and hands-on experience in building scalable, user-friendly applications.",
+        "Hey! I’m Bala Shamgith 👋, a Frontend Developer with strong fundamentals in Data Structures and Algorithms and hands-on experience in building responsive, user-friendly web applications.",
         "I specialize in JavaScript, React.js, HTML, CSS, and modern UI frameworks, with a focus on clean code, performance, and responsive design. I enjoy solving real-world problems through efficient algorithms and continuously improving my problem-solving skills.",
         "Currently, I’m actively learning and applying DSA concepts and building React.js projects to strengthen my frontend development capabilities. I’m always eager to learn new technologies and collaborate on impactful software solutions.",
         // "Outside of dev work, you'll find me tweaking layouts at 2AM, sipping overpriced coffee, or impulse-buying gadgets I absolutely convinced myself I needed 😅",

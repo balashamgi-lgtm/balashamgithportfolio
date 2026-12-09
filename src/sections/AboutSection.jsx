@@ -38,7 +38,7 @@ const AboutSection = () => {
                 <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#0d1019] aspect-[16/10]">
                   <img
                     src={PROFILE.aboutImages[0]}
-                    alt="Bala Shamgith developer portrait"
+                    alt="Bala Shamgith — Frontend Developer portrait"
                     loading="lazy"
                     className="h-full w-full object-cover object-top transition-transform duration-500 hover:scale-105"
                   />
