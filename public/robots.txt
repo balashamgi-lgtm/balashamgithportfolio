@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: 
+
+# Sitemap
+Sitemap: https://mrBala Shamgith.web.app/sitemap.xml
+
+# Crawl delay (optional - allows bots to crawl at a reasonable rate)
+Crawl-delay: 1
